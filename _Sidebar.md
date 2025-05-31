@@ -1,2 +1,2 @@
-[Clique aqui para acessar o repositório do Front-end](https://github.com/Engenheiros-de-Prompt/Front-End) 
-[Clique aqui para acessar o repositório do Back-end](https://github.com/Engenheiros-de-Prompt/Back-End) 
+[Front-end](https://github.com/Engenheiros-de-Prompt/Front-End) 
+[Back-end](https://github.com/Engenheiros-de-Prompt/Back-End) 
