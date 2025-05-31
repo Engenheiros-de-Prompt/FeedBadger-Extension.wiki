@@ -28,6 +28,18 @@ Contribuições são bem-vindas! Se você tiver sugestões, melhorias ou correç
 
 ---
 
+## 📚 Páginas da Wiki
+
+Use o menu lateral ou os links abaixo para navegar pela documentação detalhada:
+
+- 🏠 [Home](./Home)
+- ⚙️ [Instalação](./Instalação)
+- 🏗️ [Arquitetura](./Arquitetura)
+- 💾 [Estrutura do Banco de Dados](./Banco-de-Dados)
+- ❓ [FAQ / Resolução de Problemas](./FAQ)
+
+---
+
 ## 📎 Repositórios Relacionados
 
 - 🧠 [FeedBadger - Backend](https://github.com/Engenheiros-de-Prompt/Back-End)
