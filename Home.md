@@ -38,5 +38,3 @@ Contribuições são bem-vindas! Se você tiver sugestões, melhorias ou correç
 ## ✨ Desenvolvido por
 
 **Engenheiros de Prompt**  
-[github.com/Engenheiros-de-Prompt](https://github.com/Engenheiros-de-Prompt)
-
